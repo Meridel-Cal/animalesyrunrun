@@ -1,12 +1,35 @@
 package com.sistema.transporte;
 
-public class Barco extends VehiculoMarino {
+public class Barco extends VehiculoAcuatico {
 
-    public Barco(String marca, int velocidadMaxima) { super(marca, velocidadMaxima); }
+    private int capacidadPasajeros;
+    private double calado; // profundidad del casco bajo el agua, en metros
+
+    public Barco(String marca, int velocidadMaxima, int capacidadPasajeros, double calado) {
+        super(marca, velocidadMaxima); // Inicializa lo que pertenece al padre (Vehiculo)
+        this.capacidadPasajeros = capacidadPasajeros;
+        this.calado = calado;
+    }
 
     @Override
     public void moverse() {
         System.out.println("El barco " + marca + " nada como pez.");
+    }
+
+    public int getCapacidadPasajeros(){
+        return this.capacidadPasajeros;
+    }
+
+    public void setCapacidadPasajeros(int capacidadPasajeros) {
+        this.capacidadPasajeros = capacidadPasajeros;
+    }
+
+    public double getCalado(){
+        return this.calado;
+    }
+
+    public void setCalado(double calado) {
+        this.calado = calado;
     }
 }
 

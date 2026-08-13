@@ -1,4 +1,3 @@
-// Archivo: Delfin.java
 package com.smartzoo;
 
 public class Delfin extends Animal {
@@ -11,7 +10,8 @@ public class Delfin extends Animal {
 
     @Override
     public void desplazarse() {
-        System.out.println(nombre + " nada velozmente a " + metrosProfundidad + " metros de profundidad.");
+        System.out.println(nombre + " nada grácilmente a " + metrosProfundidad + " metros de profundidad.");
     }
 }
+
 

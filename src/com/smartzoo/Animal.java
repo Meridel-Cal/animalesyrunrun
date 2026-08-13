@@ -1,4 +1,3 @@
-// Archivo: Animal.java (Superclase abstracta)
 package com.smartzoo;
 
 public abstract class Animal {
@@ -13,3 +12,4 @@ public abstract class Animal {
     // Método abstracto que obliga a las subclases a implementarlo
     public abstract void desplazarse();
 }
+

@@ -1,9 +1,6 @@
 package com.sistema.transporte;
 
 public abstract class Vehiculo {
-    private int capacidadPasajeros;
-    private double nivelCombustible;
-
     protected String marca;
     protected int velocidadMaxima;
 
@@ -15,12 +12,5 @@ public abstract class Vehiculo {
     // Método abstracto para polimorfismo
     public abstract void moverse();
 
-    public int getCapacidadPasajeros(){
-        return this.capacidadPasajeros;
-    }
-
-    public void setNivelCombustible(double nivelCombustible){
-        this.nivelCombustible = nivelCombustible;
-    }
 }
 
