@@ -29,7 +29,16 @@ public class Helicoptero extends VehiculoAereo {
     }
 
     public void setCapacidadCarga(double capacidadCarga) {
-        this.capacidadCarga = capacidadCarga;
+        if (capacidadCarga >= 0) {
+            this.capacidadCarga = capacidadCarga;
+        } else {
+            System.out.println("Error: la capacidad de pasajeros no puede ser negativa.");
+        }
+    }
+
+    @Override
+    public String toString() {
+        return "Helicoptero [Marca: " + marca + ", Velocidad: " + velocidadMaxima + " km/h, Numero de rotores: " + numeroRotores+ " , Capacidad de carga: " + capacidadCarga + "]";
     }
 }
 

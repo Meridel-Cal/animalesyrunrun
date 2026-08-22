@@ -19,8 +19,12 @@ public class Automovil extends VehiculoTerrestre {
         return this.capacidadPasajeros;
     }
 
-    public void setCapacidadPasajeros(int capacidadPasajeros){
-        this.capacidadPasajeros= capacidadPasajeros;
+    public void setCapacidadPasajeros(int capacidadPasajeros) {
+        if (capacidadPasajeros >= 0) {
+            this.capacidadPasajeros = capacidadPasajeros;
+        } else {
+            System.out.println("Error: la capacidad de pasajeros no puede ser negativa.");
+        }
     }
 
     public String getTipoCombustible(){
@@ -29,6 +33,12 @@ public class Automovil extends VehiculoTerrestre {
 
     public void setTipoCombustible(String tipoCombustible){
         this.tipoCombustible = tipoCombustible;
+    }
+
+
+    @Override
+    public String toString() {
+        return "Automovil [Marca: " + marca + ", Velocidad: " + velocidadMaxima + " km/h, Capacidad de pasajeros: " + capacidadPasajeros+ " , Tipo de combustible: " + tipoCombustible + "]";
     }
 }
 

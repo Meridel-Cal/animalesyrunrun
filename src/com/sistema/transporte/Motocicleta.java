@@ -30,5 +30,10 @@ public class Motocicleta extends VehiculoTerrestre {
     public void setTieneSidecar(boolean tieneSidecar){
         this.tieneSidecar = tieneSidecar;
     }
+
+    @Override
+    public String toString() {
+        return "Motocicleta [Marca: " + marca + ", Velocidad: " + velocidadMaxima + " km/h, Cilindrada: " + cilindrada+ " , Tiene Sidecar: " + tieneSidecar + "]";
+    }
 }
 

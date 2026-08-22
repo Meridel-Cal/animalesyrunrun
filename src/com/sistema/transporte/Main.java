@@ -11,6 +11,8 @@ public class Main {
         // Ejecución polimórfica
         for (Vehiculo v : flota) {
             v.moverse();
+            System.out.println(v); // <-- esto ejecuta el toString() de cada clase automáticamente
+            System.out.println();
         }
     }
 }

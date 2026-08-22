@@ -31,5 +31,10 @@ public class Submarino extends VehiculoAcuatico {
     public void setAutonomiaDias(int autonomiaDias) {
         this.autonomiaDias = autonomiaDias;
     }
+
+    @Override
+    public String toString() {
+        return "Submarino [Marca: " + marca + ", Velocidad: " + velocidadMaxima + " km/h, Profundidad maxima: " + profundidadMaxima+ " , Autonomia en dias: " + autonomiaDias + "]";
+    }
 }
 

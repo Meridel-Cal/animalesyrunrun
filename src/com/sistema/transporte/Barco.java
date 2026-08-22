@@ -21,7 +21,11 @@ public class Barco extends VehiculoAcuatico {
     }
 
     public void setCapacidadPasajeros(int capacidadPasajeros) {
-        this.capacidadPasajeros = capacidadPasajeros;
+        if (capacidadPasajeros >= 0) {
+            this.capacidadPasajeros = capacidadPasajeros;
+        } else {
+            System.out.println("Error: la capacidad de pasajeros no puede ser negativa.");
+        }
     }
 
     public double getCalado(){
@@ -30,6 +34,11 @@ public class Barco extends VehiculoAcuatico {
 
     public void setCalado(double calado) {
         this.calado = calado;
+    }
+
+    @Override
+    public String toString() {
+        return "Barco [Marca: " + marca + ", Velocidad: " + velocidadMaxima + " km/h, Capacidad de pasajeros: " + capacidadPasajeros+ " , Calado: " + calado + "]";
     }
 }
 

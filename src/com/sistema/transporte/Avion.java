@@ -20,8 +20,12 @@ public class Avion extends VehiculoAereo {
         return this.capacidadPasajeros;
     }
 
-    public void setCapacidadPasajerose(int capacidadPasajeros){
-        this.capacidadPasajeros= capacidadPasajeros;
+    public void setCapacidadPasajeros(int capacidadPasajeros) {
+        if (capacidadPasajeros >= 0) {
+            this.capacidadPasajeros = capacidadPasajeros;
+        } else {
+            System.out.println("Error: la capacidad de pasajeros no puede ser negativa.");
+        }
     }
 
     public double getAltitudCrucero(){
@@ -30,6 +34,11 @@ public class Avion extends VehiculoAereo {
 
     public void setAltitudCrucero(double altitudCrucero){
         this.altitudCrucero= altitudCrucero;
+    }
+
+    @Override
+    public String toString() {
+        return "Avion [Marca: " + marca + ", Velocidad: " + velocidadMaxima + " km/h, Capacidad de pasajeros: " + capacidadPasajeros+ " , Altidu: " + altitudCrucero + "]";
     }
 }
 
